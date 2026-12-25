@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="presentation">
+  <defs>
+    <linearGradient id="divGradLeft" gradientUnits="userSpaceOnUse" x1="80" y1="0" x2="430" y2="0">
+      <stop offset="0%" stop-color="#ff6ba9" stop-opacity="0"/>
+      <stop offset="65%" stop-color="#ff6ba9" stop-opacity="0.70"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="divGradRight" gradientUnits="userSpaceOnUse" x1="470" y1="0" x2="820" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.85"/>
+      <stop offset="35%" stop-color="#38bdf8" stop-opacity="0.70"/>
+      <stop offset="100%" stop-color="#ff6ba9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes pulseDiamond {
+      0%, 100% { transform: scale(0.88) rotate(0deg); opacity: 0.78; }
+      50% { transform: scale(1.16) rotate(180deg); opacity: 1; }
+    }
+    .center-star {
+      transform-origin: 450px 12px;
+      animation: pulseDiamond 5.5s ease-in-out infinite;
+    }
+  </style>
+  <rect x="80" y="11.25" width="350" height="1.5" rx="0.75" fill="url(#divGradLeft)"/>
+  <rect x="470" y="11.25" width="350" height="1.5" rx="0.75" fill="url(#divGradRight)"/>
+  <g class="center-star">
+    <path d="M450,4 L452.2,9.8 L458,12 L452.2,14.2 L450,20 L447.8,14.2 L442,12 L447.8,9.8 Z" fill="#bae6fd"/>
+  </g>
+</svg>

@@ -18,21 +18,21 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - name: Generate stats card
+      - name: Generate stats card (dark)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=ChibaRie&show_icons=true&theme=radical&hide_border=true&locale=cn
-          path: profile/stats.svg
+          options: username=ChibaRie&show_icons=true&hide_rank=true&line_height=20&card_width=360&border_radius=12&locale=cn&bg_color=135,0e1222,161932&border_color=2d2846&title_color=ff6ba9&icon_color=38bdf8&text_color=cbd5e1
+          path: profile/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
-      - name: Generate top languages card
+      - name: Generate top languages card (dark)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=ChibaRie&layout=compact&theme=radical&hide_border=true&locale=cn
-          path: profile/top-langs.svg
+          options: username=ChibaRie&layout=compact&langs_count=6&card_width=320&border_radius=12&locale=cn&bg_color=135,0e1222,161932&border_color=2d2846&title_color=ff6ba9&text_color=cbd5e1
+          path: profile/top-langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 

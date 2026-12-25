@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 48" width="196" height="48" role="img" aria-label="BILIBILI 24233835">
+  <defs>
+    <clipPath id="btnClip">
+      <rect x="0.75" y="0.75" width="194.5" height="46.5" rx="14" ry="14"/>
+    </clipPath>
+    <linearGradient id="btnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101728"/>
+      <stop offset="100%" stop-color="#132036"/>
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .kicker { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, Consolas, monospace; font-size: 9px; font-weight: 700; letter-spacing: 1.6px; fill: #38bdf8; }
+    .label { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.2px; fill: #f1f5f9; }
+    @keyframes sheenSweep {
+      0%, 62% { transform: translateX(-90px) skewX(-22deg); }
+      86%, 100% { transform: translateX(260px) skewX(-22deg); }
+    }
+    .sheen { animation: sheenSweep 7.8s ease-in-out infinite; animation-delay: -2.6s; }
+  </style>
+
+  <g clip-path="url(#btnClip)">
+    <rect x="0.75" y="0.75" width="194.5" height="46.5" rx="14" fill="url(#btnBg)"/>
+    <!-- Subtle diagonal glass sheen -->
+    <rect class="sheen" x="0" y="-4" width="52" height="56" fill="url(#sheenGrad)"/>
+
+    <!-- Icon squircle -->
+    <rect x="9" y="9" width="30" height="30" rx="9" fill="#152b42"/>
+    <g transform="translate(12, 12)" color="#38bdf8">
+      <path d="M8.6 4.7a.75.75 0 0 0-1.06 1.06L9.1 7.3H6.8A2.8 2.8 0 0 0 4 10.1v6.1A2.8 2.8 0 0 0 6.8 19h10.4a2.8 2.8 0 0 0 2.8-2.8v-6.1a2.8 2.8 0 0 0-2.8-2.8h-2.3l1.56-1.54a.75.75 0 1 0-1.06-1.06L12.8 7.3h-1.6L8.6 4.7ZM6.8 8.8h10.4c.72 0 1.3.58 1.3 1.3v6.1c0 .72-.58 1.3-1.3 1.3H6.8c-.72 0-1.3-.58-1.3-1.3v-6.1c0-.72.58-1.3 1.3-1.3Zm2.3 2.5a.9.9 0 0 0-.9.9v1.5a.9.9 0 1 0 1.8 0v-1.5a.9.9 0 0 0-.9-.9Zm5.8 0a.9.9 0 0 0-.9.9v1.5a.9.9 0 1 0 1.8 0v-1.5a.9.9 0 0 0-.9-.9Z" fill="currentColor"/>
+    </g>
+
+    <!-- Two-tier typography -->
+    <text x="49" y="20" class="kicker">BILIBILI</text>
+    <text x="49" y="36" class="label">24233835</text>
+
+    <!-- Subtle external arrow -->
+    <path d="M 173 28 L 180 21 M 174.5 21 H 180 V 26.5" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.72"/>
+  </g>
+
+  <!-- Crisp border -->
+  <rect x="0.75" y="0.75" width="194.5" height="46.5" rx="14" fill="none" stroke="#1e4466" stroke-width="1.2"/>
+</svg>
